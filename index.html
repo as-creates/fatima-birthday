@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 23rd Birthday Fatima ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff5f7;
+    color: #754451;
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --pink: #f4b6c8;
+    --dark-pink: #d77f9e;
+    --light: #fff5f7;
+    --cream: #fffaf0;
+    --text: #754451;
+}
+
+section {
+    min-height: 100vh;
+    padding: 70px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #f1a9bf;
+    animation: float 8s linear infinite;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    20% { opacity: .8; }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* WELCOME */
+
+#welcome {
+    background: linear-gradient(135deg, #ffe5ed, #fff8f1);
+    flex-direction: column;
+}
+
+.bow {
+    font-size: 65px;
+    margin-bottom: 20px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-10px); }
+}
+
+.small-title {
+    letter-spacing: 4px;
+    font-size: 11px;
+    color: #c47d95;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+#welcome h1 {
+    font-size: clamp(45px, 9vw, 85px);
+    color: #b65e7c;
+    line-height: 1.15;
+}
+
+#welcome h1 span {
+    font-style: italic;
+    color: #e59ab2;
+}
+
+.subtitle {
+    margin: 25px 0;
+    font-size: 15px;
+    color: #986b79;
+    line-height: 1.8;
+}
+
+.main-btn {
+    background: #d985a1;
+    color: white;
+    padding: 16px 35px;
+    border-radius: 40px;
+    font-size: 14px;
+    box-shadow: 0 8px 20px #e7b4c4;
+}
+
+.main-btn:hover {
+    background: #bd6e8b;
+}
+
+.scroll {
+    position: absolute;
+    bottom: 25px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #c18a9c;
+}
+
+/* GIFT */
+
+#gift {
+    background: #fffaf6;
+    flex-direction: column;
+}
+
+.section-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #d18ba2;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-size: clamp(35px, 6vw, 55px);
+    color: #a95f79;
+    margin-bottom: 20px;
+}
+
+.gift-box {
+    font-size: 110px;
+    cursor: pointer;
+    margin: 30px;
+    transition: .5s;
+    animation: bounce 2s infinite;
+}
+
+.gift-box:hover {
+    transform: scale(1.15) rotate(-8deg);
+}
+
+.hint {
+    font-size: 13px;
+    color: #b78b98;
+}
+
+#gift-message {
+    display: none;
+    max-width: 500px;
+    margin: 25px auto 0;
+    padding: 30px;
+    background: #fff0f4;
+    border-radius: 25px;
+    animation: appear .8s ease;
+}
+
+#gift-message h2 {
+    color: #b65e7c;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#gift-message p {
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+
+
+
+
+/* LETTER */
+
+#letter {
+    background: #fffaf6;
+    flex-direction: column;
+}
+
+.letter-paper {
+    max-width: 650px;
+    width: 100%;
+    padding: 45px;
+    background: white;
+    border: 1px solid #f8dce5;
+    box-shadow: 0 10px 35px #f0d4dc;
+    border-radius: 5px;
+    text-align: left;
+}
+
+.letter-paper h2 {
+    font-family: 'Pacifico', cursive;
+    color: #cc7c98;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.letter-paper p {
+    color: #87616e;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.signature {
+    font-family: 'Pacifico', cursive;
+    color: #cc7c98;
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+/* BIRTHDAY CAKE */
+
+#birthday {
+    background: linear-gradient(140deg, #ffe6ed, #fff8f1);
+    flex-direction: column;
+}
+
+.cake {
+    font-size: 120px;
+    margin: 30px;
+    animation: bounce 2s infinite;
+}
+
+#birthday h2 {
+    font-size: clamp(35px, 7vw, 65px);
+    color: #b65e7c;
+}
+
+#birthday p {
+    line-height: 2;
+    margin: 20px 0;
+    color: #946878;
+}
+
+.final-btn {
+    background: white;
+    color: #c77b96;
+    border: 1px solid #efc0d0;
+    border-radius: 30px;
+    padding: 14px 30px;
+}
+
+#final-message {
+    display: none;
+    margin-top: 30px;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #b65e7c;
+    animation: appear 1s ease;
+}
+
+footer {
+    background: #fff5f7;
+    padding: 25px;
+    text-align: center;
+    font-size: 12px;
+    color: #b77d91;
+}
+
+@media(max-width:600px) {
+   
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME -->
+
+<section id="welcome">
+
+    <div class="bow">🎀</div>
+
+    <p class="small-title">A little something for someone special</p>
+
+    <h1>Happy Birthday,<br><span>Fatima ♡</span></h1>
+
+    <p class="subtitle">
+        23 years of being wonderful.<br>
+        And a whole new chapter waiting for you...
+    </p>
+
+    <button class="main-btn" onclick="goTo('gift')">
+        Open your surprise ♡
+    </button>
+
+    <div class="scroll">SCROLL DOWN TO EXPLORE ↓</div>
+
+</section>
+
+
+<!-- GIFT -->
+
+<section id="gift">
+
+    <p class="section-label">A LITTLE SURPRISE</p>
+
+    <h2 class="section-title">Something special for you...</h2>
+
+    <div class="gift-box" onclick="openGift()">🎁</div>
+
+    <p class="hint">Psst... tap the gift to open it ♡</p>
+
+    <div id="gift-message">
+
+        <h2>Surprise, Fatima! 💗</h2>
+
+        <p>
+            If I could wrap all the love, happiness and beautiful
+            moments you bring into this world into one little box,
+            it would still never be enough.
+            <br><br>
+            You deserve all the beautiful things life has to offer.
+            And today, we're celebrating YOU!
+        </p>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- LETTER -->
+
+<section id="letter">
+
+    <p class="section-label">A LETTER FROM THE HEART</p>
+
+    <h2 class="section-title">A little note for you 💌</h2>
+
+    <div class="letter-paper">
+
+        <h2>Dear Sissyy Fatima,</h2>
+
+        <p>
+            Happy 23rd Birthday to one of the most special person
+            in my life!
+        </p>
+
+        <p>
+            I don't think words will ever be enough to describe
+            how grateful I am to have you as my sister.
+            Through all the laughs, the little arguments,
+            the crazy moments and all the memories we've made,
+            one thing will always remain the same:
+            I'm lucky to have you.
+        </p>
+
+        <p>
+            I hope this new chapter brings you endless happiness,
+            unexpected adventures, beautiful opportunities
+            and everything your heart has been wishing for.
+        </p>
+
+        <p>
+            Never stop dreaming, never stop shining,
+            and never forget how loved and appreciated you are.
+        </p>
+
+        <p>
+            No matter how old we get or where life takes us,
+            you'll always have me cheering for you.
+        </p>
+
+        <p>
+            Here's to 23, to new memories, and to a lifetime
+            of beautiful moments together.
+        </p>
+
+        <div class="signature">
+            With all my love, Sissy ♡
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL BIRTHDAY -->
+
+<section id="birthday">
+
+    <p class="section-label">THE BIG DAY IS HERE!</p>
+
+    <div class="cake">🎂</div>
+
+    <h2>Chapter 23 begins!</h2>
+
+    <p>
+        May your days be as sweet as cake,<br>
+        your dreams as big as the sky,<br>
+        and your happiness as endless as the stars.
+    </p>
+
+    <button class="final-btn" onclick="makeWish()">
+        Make a wish ✨
+    </button>
+
+    <div id="final-message">
+        Happy 23rd Birthday, Fatima! 💗<br>
+        <span style="font-size:17px">
+            You deserve the whole universe.
+        </span>
+        <br>🎀🌷✨
+    </div>
+
+</section>
+
+<footer>
+    Made with lots of love, just for Fatima ♡
+    <br><br>
+    © A little world made for you · 23
+</footer>
+
+
+<script>
+
+// NAVIGATION
+
+function goTo(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: 'smooth'
+    });
+}
+
+
+// OPEN GIFT
+
+function openGift() {
+
+    const message = document.getElementById('gift-message');
+
+    message.style.display = 'block';
+
+    document.querySelector('.gift-box').innerHTML = '💝';
+
+    document.querySelector('.hint').innerHTML =
+        'A little happiness, just for you! ♡';
+
+}
+
+
+// MAKE A WISH
+
+function makeWish() {
+
+    document.getElementById('final-message').style.display = 'block';
+
+    document.querySelector('.final-btn').innerHTML =
+        'Your wish is on its way! 💗';
+
+    confetti();
+
+}
+
+
+// CONFETTI
+
+function confetti() {
+
+    const emojis = ['💗', '💕', '✨', '🌸', '🎀', '💖'];
+
+    for (let i = 0; i < 45; i++) {
+
+        const item = document.createElement('div');
+
+        item.innerHTML =
+            emojis[Math.floor(Math.random() * emojis.length)];
+
+        item.style.position = 'fixed';
+        item.style.left = Math.random() * 100 + 'vw';
+        item.style.top = '-30px';
+        item.style.fontSize = '20px';
+        item.style.zIndex = '1000';
+        item.style.pointerEvents = 'none';
+
+        document.body.appendChild(item);
+
+        const duration = 2500 + Math.random() * 2000;
+
+        item.animate([
+            { transform: 'translateY(0) rotate(0deg)', opacity: 1 },
+            { transform: `translateY(110vh) rotate(500deg)`, opacity: 0 }
+        ], {
+            duration: duration,
+            easing: 'ease-in'
+        });
+
+        setTimeout(() => item.remove(), duration);
+    }
+
+}
+
+
+// FLOATING HEARTS
+
+function createHeart() {
+
+    const heart = document.createElement('div');
+
+    heart.className = 'heart';
+    heart.innerHTML = ['♡', '♥', '✧', '💕'][
+        Math.floor(Math.random() * 4)
+    ];
+
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.fontSize = (15 + Math.random() * 20) + 'px';
+    heart.style.animationDuration = (5 + Math.random() * 5) + 's';
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+
+}
+
+setInterval(createHeart, 700);
+
+</script>
+
+</body>
+</html>
